@@ -1,8 +1,8 @@
 # Balanced Lotto Ticket Generator (6/49 + Superzahl)
 
-Generate **statistically balanced** lottery tickets for German-style **6 aus 49** plus **Superzahl (0–9)**.
+Generate statistically balanced lottery tickets for German-style 6 aus 49 plus Superzahl (0–9).
 
-⚠️ **Important:** This project does **not** improve your odds. Every combination has the same probability of winning.
+**Important:** This project does **not** improve your odds. Every combination has the same probability of winning.
 “Balanced” here means the tickets follow common structural heuristics (even/odd, low/high, typical sums) to avoid extreme-looking patterns.
 
 ## What “balanced” means (heuristics)
